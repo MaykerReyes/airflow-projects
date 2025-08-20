@@ -1,0 +1,14 @@
+[2024-01-25T00:00:04.613+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: first.process scheduled__2024-01-24T00:00:00+00:00 [queued]>
+[2024-01-25T00:00:04.641+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: first.process scheduled__2024-01-24T00:00:00+00:00 [queued]>
+[2024-01-25T00:00:04.644+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2024-01-25T00:00:04.684+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): process> on 2024-01-24 00:00:00+00:00
+[2024-01-25T00:00:04.696+0000] {standard_task_runner.py:60} INFO - Started process 2467 to run task
+[2024-01-25T00:00:04.703+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'first', 'process', 'scheduled__2024-01-24T00:00:00+00:00', '--job-id', '44', '--raw', '--subdir', 'DAGS_FOLDER/First.py', '--cfg-path', '/tmp/tmp4nxunsua']
+[2024-01-25T00:00:04.706+0000] {standard_task_runner.py:88} INFO - Job 44: Subtask process
+[2024-01-25T00:00:04.779+0000] {task_command.py:423} INFO - Running <TaskInstance: first.process scheduled__2024-01-24T00:00:00+00:00 [running]> on host a408b3aefdeb
+[2024-01-25T00:00:04.911+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='***@example.com' AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='first' AIRFLOW_CTX_TASK_ID='process' AIRFLOW_CTX_EXECUTION_DATE='2024-01-24T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2024-01-24T00:00:00+00:00'
+[2024-01-25T00:00:04.915+0000] {First.py:25} INFO - performing processing
+[2024-01-25T00:00:04.915+0000] {python.py:201} INFO - Done. Returned value was: None
+[2024-01-25T00:00:04.928+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=first, task_id=process, execution_date=20240124T000000, start_date=20240125T000004, end_date=20240125T000004
+[2024-01-25T00:00:04.958+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2024-01-25T00:00:05.004+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
